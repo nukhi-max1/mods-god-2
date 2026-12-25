@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="sovereign_boss"
+version="1.0.0"
+displayName="Sovereign Boss Mod"
+authors="Creator"
+description='''
+Sovereign Aurelius (Raja Para Dewa) - Bos kustom bergaya dewa dengan model 3D, Infinite Defense, dan skill bergaya Gilgamesh.
+'''
+
+[[dependencies.sovereign_boss]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sovereign_boss]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.sovereign_boss]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4.9,)"
+ordering="AFTER"
+side="BOTH"
